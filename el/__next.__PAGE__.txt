@@ -1,9 +1,8 @@
 1:"$Sreact.fragment"
-7:I[34628,["/el/_next/static/chunks/09atq5vzm0r18.js","/el/_next/static/chunks/0gom.pdxblcpt.js","/el/_next/static/chunks/0zhr3hj3fa9on.js"],"default"]
-8:I[65187,["/el/_next/static/chunks/09atq5vzm0r18.js","/el/_next/static/chunks/0gom.pdxblcpt.js"],"OutletBoundary"]
-9:"$Sreact.suspense"
+5:I[34628,["/el/_next/static/chunks/07a9p_zuepgrt.js","/el/_next/static/chunks/0gom.pdxblcpt.js"],"default"]
+6:I[65187,["/el/_next/static/chunks/07a9p_zuepgrt.js","/el/_next/static/chunks/0gom.pdxblcpt.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
 :HL["https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Allura&family=Inter:wght@400;500;600;700&display=swap","style"]
-:HL["/el/_next/static/chunks/0~foo0ce69dok.css","style"]
 2:T75ff,<div class="etahome">
 
 
@@ -222,9 +221,7 @@
 </div></footer>
 
 </div>
-0:{"rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Allura&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet","precedence":"default"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"6lY21LrNG-yI1RQPQZ3a6"}
-3:["$","$L7",null,{}]
-4:["$","link","0",{"rel":"stylesheet","href":"/el/_next/static/chunks/0~foo0ce69dok.css","precedence":"next"}]
-5:["$","script","script-0",{"src":"/el/_next/static/chunks/0zhr3hj3fa9on.js","async":true}]
-6:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
-a:null
+0:{"rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Allura&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet","precedence":"default"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],null,"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"i86_VRa-sYb-uzhYtYph5"}
+3:["$","$L5",null,{}]
+4:["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]
+8:null

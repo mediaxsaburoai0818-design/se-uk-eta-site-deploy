@@ -1,9 +1,8 @@
 1:"$Sreact.fragment"
-7:I[17992,["/hr/_next/static/chunks/0z5x~3_a84izs.js","/hr/_next/static/chunks/0meg-f8va0cx9.js","/hr/_next/static/chunks/0s0t0m5ulia5j.js"],"default"]
-8:I[86409,["/hr/_next/static/chunks/0z5x~3_a84izs.js","/hr/_next/static/chunks/0meg-f8va0cx9.js"],"OutletBoundary"]
-9:"$Sreact.suspense"
+5:I[17992,["/hr/_next/static/chunks/0anqkybpapbun.js","/hr/_next/static/chunks/0meg-f8va0cx9.js"],"default"]
+6:I[86409,["/hr/_next/static/chunks/0anqkybpapbun.js","/hr/_next/static/chunks/0meg-f8va0cx9.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
 :HL["https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Allura&family=Inter:wght@400;500;600;700&display=swap","style"]
-:HL["/hr/_next/static/chunks/0~foo0ce69dok.css","style"]
 2:T5a50,<div class="etahome">
 
 
@@ -221,9 +220,7 @@
   <p class="note">Ova stranica nije službena stranica vlade Ujedinjenog Kraljevstva.</p>
 </div></footer>
 
-</div>0:{"rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Allura&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet","precedence":"default"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5"],"$L6"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Q8B3NaGKxG500Oi6hcSS0"}
-3:["$","$L7",null,{}]
-4:["$","link","0",{"rel":"stylesheet","href":"/hr/_next/static/chunks/0~foo0ce69dok.css","precedence":"next"}]
-5:["$","script","script-0",{"src":"/hr/_next/static/chunks/0s0t0m5ulia5j.js","async":true}]
-6:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
-a:null
+</div>0:{"rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Allura&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet","precedence":"default"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],null,"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"zQPxmiHyZj-KVs_RsaY-r"}
+3:["$","$L5",null,{}]
+4:["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]
+8:null
