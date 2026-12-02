@@ -3,4 +3,4 @@ Allow: /
 Disallow: /_next/
 Disallow: /api/
 
-Sitemap: https://eta-ro.com/sitemap.xml
+Sitemap: https://eta-se.com/ro/sitemap.xml
