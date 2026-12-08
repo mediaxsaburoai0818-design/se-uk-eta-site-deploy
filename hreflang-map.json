@@ -329,6 +329,35 @@
   "zh-tw": "/zh-tw/official-gov-uk-site/",
   "zh-cn": "/zh-cn/official-gov-uk-site/"
  },
+ "photo-requirements": {
+  "es": "/es/requisitos-foto-eta/",
+  "nl": "/nl/eta-foto-eisen/",
+  "pt": "/pt/fotografia-para-a-eta/",
+  "da": "/da/eta-foto-krav/",
+  "no": "/no/bildekrav-uk-eta/",
+  "cs": "/cs/foto-pro-eta/",
+  "fi": "/fi/eta-valokuva/",
+  "hu": "/hu/eta-foto-kovetelmenyek/",
+  "ko": "/ko/eta-sajin-gyujeong/",
+  "he": "/he/drishot-tmuna-eta/",
+  "en": "/en/uk-eta-photo-requirements/",
+  "zh-tw": "/zh-tw/uk-eta-photo-requirements/"
+ },
+ "northern-ireland-ireland": {
+  "es": "/es/irlanda-del-norte-eta/",
+  "nl": "/nl/noord-ierland-en-ierland-eta/",
+  "pt": "/pt/irlanda-do-norte-e-irlanda-eta/",
+  "da": "/da/nordirland-og-irland-eta/",
+  "no": "/no/nord-irland-irland-eta/",
+  "cs": "/cs/severni-irsko-a-irsko/",
+  "fi": "/fi/pohjois-irlanti-ja-irlanti/",
+  "hu": "/hu/eszak-irorszag-es-irorszag/",
+  "ko": "/ko/bukaillaendeu-aillaendeu/",
+  "he": "/he/tzfon-irland-veirland/",
+  "en": "/en/northern-ireland-ireland-eta/",
+  "zh-tw": "/zh-tw/northern-ireland-ireland-eta/",
+  "zh-cn": "/zh-cn/northern-ireland-and-ireland/"
+ },
  "mobile-app": {
   "es": "/es/app-oficial-uk-eta/",
   "nl": "/nl/uk-eta-app/",
