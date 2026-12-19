@@ -1,0 +1,227 @@
+1:"$Sreact.fragment"
+5:I[61574,["/_next/static/chunks/0n.t5a442hzs8.js","/_next/static/chunks/15eih_ht.9_d9.js","/_next/static/chunks/11mapx413~__q.js"],"default"]
+6:I[63554,["/_next/static/chunks/0n.t5a442hzs8.js","/_next/static/chunks/15eih_ht.9_d9.js","/_next/static/chunks/11mapx413~__q.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+:HL["https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Allura&family=Inter:wght@400;500;600;700&display=swap","style"]
+2:T7c55,<div class="etahome">
+
+
+<div class="trustbar"><div class="container">
+  <span>Laman maklumat bebas tentang UK ETA. Kami tidak bergabung dengan kerajaan United Kingdom.</span>
+  <span>Maklumat rasmi: <a href="https://www.gov.uk/electronic-travel-authorisation" rel="nofollow noopener" target="_blank">GOV.UK ↗</a></span>
+</div></div>
+
+
+<header class="header"><div class="container">
+  <a class="brand" href="/ms/">
+    <img src="/home/crown-navy.png" alt="" width="44" height="44">
+    <span>
+      <span class="name">UK ETA</span>
+      <span class="sub">Kebenaran Perjalanan Elektronik ke United Kingdom</span>
+    </span>
+  </a>
+  <nav class="nav" aria-label="Menu utama">
+    <a href="/ms/apakah-eta/">Gambaran keseluruhan</a>
+    <a href="/ms/siapa-perlu-eta/">Siapa yang perlu?</a>
+    <a href="/ms/cara-memohon/">Cara memohon</a>
+    <a href="/ms/dokumen-diperlukan/">Syarat</a>
+    <a href="/ms/tempoh-tinggal/">Perjalanan ke UK</a>
+    <a href="/ms/soalan-lazim/">Soalan lazim</a>
+    <a href="/ms/berita-eta/">Berita</a>
+  </nav>
+  <div class="spacer"></div>
+  <div class="tools">
+    <details class="langmenu"><summary class="lang" aria-label="Tukar bahasa">MS <span aria-hidden="true">⌄</span></summary><ul><li><a href="/" hreflang="sv" lang="sv">Svenska</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/hr/" hreflang="hr" lang="hr">Hrvatski</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/da/" hreflang="da" lang="da">Dansk</a></li><li><a href="/no/" hreflang="no" lang="no">Norsk</a></li><li><a href="/fi/" hreflang="fi" lang="fi">Suomi</a></li><li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li><li><a href="/hu/" hreflang="hu" lang="hu">Magyar</a></li><li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li><li><a href="/he/" hreflang="he" lang="he">עברית</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh-tw/" hreflang="zh-tw" lang="zh-tw">繁體中文</a></li><li><a href="/zh-cn/" hreflang="zh-cn" lang="zh-cn">简体中文</a></li><li><a href="/ms/" hreflang="ms" lang="ms">Bahasa Melayu</a></li></ul></details>
+    <a class="iconbtn" href="/ms/soalan-lazim/" aria-label="Indeks panduan">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    </a>
+    <button class="iconbtn burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <a class="btn" href="https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta" target="_blank" rel="noopener noreferrer">Mohon UK ETA <span class="arrow" aria-hidden="true">→</span></a>
+  </div>
+</div></header></div>
+<!--BLOCK-->
+<div class="etahome"><div>
+
+
+<section class="hero">
+  <div class="hero-media">
+    <img src="/home/hero-westminster.jpg" alt="Istana Westminster dan Big Ben di tebing Sungai Thames, London" width="2121" height="900" fetchpriority="high">
+  </div>
+  <div class="container">
+    <div class="hero-inner">
+      <span class="hero-pill">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="color:#062F55"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>
+        <span>Maklumat UK ETA untuk pengembara Brunei dan Malaysia</span>
+      </span>
+      <h1>UK ETA<span class="sub">Kebenaran Perjalanan Elektronik ke United Kingdom</span></h1>
+      <p class="lead">Pengembara dari negara yang tidak memerlukan visa, termasuk Brunei dan Malaysia, memerlukan UK ETA untuk lawatan singkat ke United Kingdom (UK).</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta" target="_blank" rel="noopener noreferrer">Mohon UK ETA <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="textlink" href="#oversikt">Ketahui lebih lanjut tentang UK ETA <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-script" aria-hidden="true">Explore<br><span>the UK</span></div>
+  <a class="hero-card" href="/ms/apakah-eta/" style="text-decoration:none">
+    <p>England, Scotland, Wales dan Ireland Utara</p>
+    <span class="round" aria-hidden="true">→</span>
+  </a>
+</section>
+
+
+<div class="keyfacts"><div class="container"><div class="panel">
+  <div class="cell">
+    <img src="/home/fact-fee.png" alt="" width="30" height="30">
+    <span><span class="v">£20</span><span class="k">Bayaran permohonan</span></span>
+  </div>
+  <div class="cell">
+    <img src="/home/fact-time.png" alt="" width="30" height="30">
+    <span><span class="v">Beberapa minit</span><span class="k">Keputusan automatik bagi kebanyakan pemohon</span></span>
+  </div>
+  <div class="cell">
+    <img src="/home/fact-valid.png" alt="" width="30" height="30">
+    <span><span class="v">2 tahun</span><span class="k">Tempoh sah</span></span>
+  </div>
+</div></div></div>
+
+
+<section class="section"><div class="container two-col">
+  <article class="block" id="oversikt">
+    <div class="body">
+      <span class="eyebrow">Gambaran keseluruhan</span>
+      <h2>Apakah UK ETA?</h2>
+      <p>UK ETA (Electronic Travel Authorisation atau Kebenaran Perjalanan Elektronik) ialah kebenaran perjalanan digital yang perlu diperoleh oleh pengembara dari negara yang tidak memerlukan visa sebelum melawat United Kingdom untuk pelancongan, urusan perniagaan, kursus pengajian jangka pendek atau transit. UK ETA bukan visa.</p>
+      <a class="textlink" href="/ms/apakah-eta/">Ketahui lebih lanjut tentang UK ETA <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+    <div class="visual"><img src="/home/union-jack.jpg" alt="Bendera Union Jack berlatarkan langit biru" width="1200" height="840" loading="lazy"></div>
+  </article>
+
+  <article class="block" id="vem">
+    <div class="body">
+      <span class="eyebrow">Siapa yang perlu?</span>
+      <h2>Siapakah yang memerlukan UK ETA?</h2>
+      <p>Pengembara dari negara yang tidak memerlukan visa, termasuk Brunei dan Malaysia, memerlukan UK ETA untuk lawatan singkat ke mana-mana bahagian United Kingdom: England, Scotland, Wales dan Ireland Utara.</p>
+      <a class="textlink" href="/ms/siapa-perlu-eta/">Semak sama ada anda memerlukan UK ETA <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+    <div class="visual map"><div class="map-wrap">
+      <img src="/home/uk-map.png" alt="Peta United Kingdom yang menunjukkan England, Scotland, Wales dan Ireland Utara" width="672" height="900" loading="lazy">
+      <span class="ml ml-sc">Scotland</span>
+      <span class="ml ml-ni">Ireland<br>Utara</span>
+      <span class="ml ml-ie">Ireland</span>
+      <span class="ml ml-wa">Wales</span>
+      <span class="ml ml-en">England</span>
+    </div></div>
+  </article>
+</div></section>
+
+
+<section class="band"><div class="container cols">
+  <div id="krav">
+    <span class="eyebrow">Syarat</span>
+    <h2>Perkara yang anda perlukan</h2>
+    <p class="muted" style="margin-top:8px;font-size:14.5px">Untuk memohon UK ETA, anda memerlukan perkara berikut:</p>
+    <div class="req-grid">
+      <div class="req-card"><img src="/home/req-passport.png" alt="" width="34" height="34"><div class="num">1</div><div class="t">Pasport yang sah</div><div class="d">Gambar atau imbasan halaman foto pasport.</div></div>
+      <div class="req-card"><img src="/home/req-photo.png" alt="" width="34" height="34"><div class="num">2</div><div class="t">Gambar wajah</div><div class="d">Gambar wajah anda yang jelas.</div></div>
+      <div class="req-card"><img src="/home/req-email.png" alt="" width="34" height="34"><div class="num">3</div><div class="t">Alamat e-mel</div><div class="d">Untuk menerima keputusan permohonan.</div></div>
+      <div class="req-card"><img src="/home/req-card.png" alt="" width="34" height="34"><div class="num">4</div><div class="t">Kad pembayaran</div><div class="d">Untuk menjelaskan bayaran permohonan (£20).</div></div>
+    </div>
+  </div>
+
+  <div id="ansokan">
+    <span class="eyebrow">Permohonan</span>
+    <h2>Cara memohon</h2>
+    <p class="muted" style="margin-top:8px;font-size:14.5px">Permohonan dibuat melalui aplikasi rasmi UK ETA.</p>
+    <div class="app-wrap">
+      <div>
+        <div class="steps">
+          <div class="step"><div class="circle">01</div><div class="d">Muat turun aplikasi UK ETA</div></div>
+          <span class="step-sep" aria-hidden="true">→</span>
+          <div class="step"><div class="circle">02</div><div class="d">Imbas pasport dan ambil gambar wajah</div></div>
+          <span class="step-sep" aria-hidden="true">→</span>
+          <div class="step"><div class="circle">03</div><div class="d">Lengkapkan borang dan buat bayaran (£20)</div></div>
+          <span class="step-sep" aria-hidden="true">→</span>
+          <div class="step"><div class="circle">04</div><div class="d">Tunggu kelulusan</div></div>
+        </div>
+        <a class="textlink" href="/ms/cara-memohon/" style="margin-top:20px">Lihat panduan langkah demi langkah <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <img class="phone" src="/home/phone-mock.png" alt="Aplikasi UK ETA pada telefon bimbit" width="760" height="1497" loading="lazy">
+    </div>
+  </div>
+</div></section>
+
+
+<section class="section lower"><div class="container lower-grid">
+  <div class="lower-main">
+    <div class="row-travel">
+  <div id="resa">
+    <span class="eyebrow">Perjalanan ke UK</span>
+    <h2>Perjalanan ke United Kingdom</h2>
+    <p>UK ETA meliputi perjalanan ke England, Scotland, Wales dan Ireland Utara. Republik Ireland tidak termasuk. Peraturan ini juga terpakai semasa transit, bergantung pada sama ada anda kekal di kawasan transit lapangan terbang (airside) atau melepasi kawalan sempadan (landside).</p>
+    <a class="textlink" href="/ms/tempoh-tinggal/">Ketahui lebih lanjut tentang peraturan perjalanan <span class="arrow" aria-hidden="true">→</span></a>
+  </div>
+
+  <div class="photo-cards">
+    <a class="photo-card" href="/ms/tempoh-tinggal/">
+      <img src="/home/airside.jpg" alt="Dewan berlepas lapangan terbang pada waktu senja" width="800" height="600" loading="lazy">
+      <span class="cap"><span class="t">Transit airside</span><span class="d">Biasanya anda tidak memerlukan UK ETA.</span></span>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
+    <a class="photo-card" href="/ms/apakah-eta/">
+      <img src="/home/landside.jpg" alt="Dewan ketibaan lapangan terbang dengan para pengembara" width="800" height="600" loading="lazy">
+      <span class="cap"><span class="t">Transit landside</span><span class="d">Anda memerlukan UK ETA.</span></span>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
+  </div>
+
+    </div>
+    <div class="row-sv">
+  <div>
+    <span class="eyebrow">UK ETA untuk warganegara Brunei dan Malaysia</span>
+    <h2>UK ETA untuk warganegara Brunei dan Malaysia</h2>
+    <p>Perkara yang terpakai bagi pengembara dari Brunei dan Malaysia, termasuk tempoh sah ETA, jenis perjalanan yang diliputi dan soalan lazim.</p>
+    <a class="textlink" href="#svenska">Maklumat lanjut untuk warganegara Brunei dan Malaysia <span class="arrow" aria-hidden="true">→</span></a>
+  </div>
+  <img src="/home/city-airport.jpg" alt="" width="1200" height="600" loading="lazy">
+</div>
+  </div>
+  <aside class="ql">
+    <span class="eyebrow">Pautan pantas</span>
+    <div class="ql-item"><img src="/home/ql-faq.png" alt="" width="26" height="26"><span><span class="t">Soalan lazim</span><br><a class="textlink" href="/ms/soalan-lazim/">Lihat soalan lazim <span aria-hidden="true">→</span></a></span></div>
+    <div class="ql-item"><img src="/home/ql-news.png" alt="" width="26" height="26"><span><span class="t">Kemas kini terkini</span><br><a class="textlink" href="/ms/">Lihat kemas kini terkini <span aria-hidden="true">→</span></a></span></div>
+    <div class="ql-item"><img src="/home/ql-links.png" alt="" width="26" height="26"><span><span class="t">Halaman berguna</span><br><a class="textlink" href="/ms/soalan-lazim/">Lihat halaman berguna <span aria-hidden="true">→</span></a></span></div>
+  </aside>
+</div></section>
+
+
+</div><section class="band xsec"><div class="container"><span class="eyebrow">Tempoh sah dan masa memohon</span><h2>Tempoh sah ETA dan bila perlu memohon</h2><p class="xlead">Bila anda perlu memohon dan berapa lama ETA anda kekal sah.</p><div class="xcards x2"><div class="xcard"><h3>Tempoh sah</h3><p>ETA sah selama <strong>2 tahun</strong> dari tarikh ia dikeluarkan dan membolehkan anda membuat beberapa perjalanan ke UK. Jika pasport anda tamat tempoh dalam tempoh 2 tahun itu, ETA turut tamat bersamanya. Dalam keadaan ini, perbaharui pasport anda terlebih dahulu, kemudian mohon ETA yang baharu.</p></div><div class="xcard"><h3>Bila perlu memohon</h3><p>Kebanyakan pemohon menerima keputusan automatik dalam masa <strong>beberapa minit</strong> melalui aplikasi UK ETA. Mohon sekurang-kurangnya 3 hari bekerja sebelum perjalanan kerana sebilangan kecil permohonan memerlukan semakan lanjut. Setelah diluluskan, anda akan menerima e-mel pengesahan. Biasanya anda tidak perlu menunjukkan nombor ETA di kawalan sempadan, tetapi sebaiknya simpan pengesahan tersebut (tangkapan skrin atau cetakan).</p></div></div></div></section><section class="section xsec"><div class="container"><span class="eyebrow">Transit</span><h2>Transit melalui UK</h2><p class="xlead">Keperluan ETA semasa menukar penerbangan bergantung pada jenis transit.</p><div class="xcards x2"><div class="xcard"><span class="eyebrow">Transit udara (airside)</span><h3>Biasanya ETA tidak diperlukan</h3><p>Jika anda tidak melepasi kawalan sempadan UK dan kekal di kawasan transit lapangan terbang, biasanya anda tidak memerlukan ETA. Jika anda meninggalkan kawasan transit, contohnya untuk bermalam atau berpindah ke lapangan terbang lain, anda memerlukan ETA.</p></div><div class="xcard"><span class="eyebrow">Transit darat (landside)</span><h3>ETA lazimnya diperlukan</h3><p>Jika anda melepasi kawalan sempadan UK, contohnya ketika menaiki Eurostar (kereta api melalui Terowong Selat Inggeris) atau feri, anda lazimnya memerlukan ETA.</p></div></div></div></section><section id="svenska" class="band xsec"><div class="container"><span class="eyebrow">Untuk rakyat Brunei dan Malaysia</span><h2>UK ETA untuk warganegara Brunei dan Malaysia</h2><p class="xlead">Warganegara Brunei dan Malaysia boleh melawat UK tanpa visa untuk tempoh tinggal sehingga 6 bulan. Namun, mereka mesti memiliki UK ETA sebelum melancong bagi perjalanan pada atau selepas 8 Januari 2025. Syarat ini terpakai bagi percutian, perjalanan perniagaan, lawatan keluarga dan transit.</p><div class="xcards x4"><div class="xcard"><h3>Siapa yang memerlukan ETA</h3><p>Setiap warganegara Brunei dan Malaysia yang ke UK untuk lawatan singkat, termasuk kanak-kanak dan bayi. Setiap orang memerlukan permohonan berasingan.</p></div><div class="xcard"><h3>Terikat pada pasport</h3><p>ETA terikat pada pasport yang digunakan semasa memohon. Jika anda memperoleh pasport baharu, anda perlu memohon semula walaupun tempoh 2 tahun masih berbaki.</p></div><div class="xcard"><h3>Destinasi popular</h3><p>London, Manchester, Edinburgh, Birmingham dan bandar-bandar lain. Satu ETA meliputi England, Scotland, Wales dan Ireland Utara.</p></div><div class="xcard"><h3>Bila perlu memohon</h3><p>Sekurang-kurangnya 3 hari bekerja sebelum berlepas. Kebanyakan keputusan dibuat secara automatik dalam masa beberapa minit, tetapi sebilangan kecil permohonan memerlukan semakan lanjut.</p></div></div></div></section><section id="faq" class="section xsec"><div class="container xnarrow"><span class="eyebrow">Soalan lazim</span><h2>Soalan lazim</h2><div class="xfaq"><details><summary><span>Adakah warganegara Brunei dan Malaysia memerlukan UK ETA?</span><span class="xplus" aria-hidden="true">+</span></summary><p>Ya. Pengembara dari negara yang tidak memerlukan visa, termasuk Brunei dan Malaysia, mesti memiliki UK ETA sebelum melancong ke UK bagi perjalanan pada atau selepas 8 Januari 2025. Syarat ini terpakai bagi pelancongan, urusan perniagaan, lawatan keluarga dan transit.</p></details><details><summary><span>Berapakah bayaran UK ETA dan berapa lama tempoh sahnya?</span><span class="xplus" aria-hidden="true">+</span></summary><p>Bayaran UK ETA ialah £20. ETA sah selama 2 tahun dari tarikh ia dikeluarkan dan membolehkan anda membuat beberapa perjalanan ke UK, setiap satu sehingga 6 bulan.</p></details><details><summary><span>Apakah perbezaan antara UK ETA dan visa?</span><span class="xplus" aria-hidden="true">+</span></summary><p>UK ETA ialah kebenaran digital yang dipermudahkan untuk lawatan singkat (sehingga 6 bulan). Bayarannya £20 dan permohonan dibuat dalam talian. Visa UK pula memerlukan temu janji di pusat permohonan visa, dengan bayaran bermula £135 (visa Standard Visitor, sehingga 6 bulan). Untuk bekerja di UK, sama ada dengan ETA atau visa Standard Visitor, anda memerlukan visa kerja yang berasingan.</p></details><details><summary><span>Adakah kanak-kanak memerlukan UK ETA sendiri?</span><span class="xplus" aria-hidden="true">+</span></summary><p>Ya. Setiap pengembara memerlukan UK ETA sendiri tanpa mengira umur, termasuk bayi dan kanak-kanak. Ibu bapa atau penjaga boleh memohon bagi pihak kanak-kanak menggunakan pasport kanak-kanak tersebut.</p></details><details><summary><span>Bolehkah saya menggunakan ETA sedia ada dengan pasport baharu?</span><span class="xplus" aria-hidden="true">+</span></summary><p>Tidak. UK ETA terikat pada pasport yang digunakan semasa memohon. Jika anda memperoleh pasport baharu, anda perlu memohon ETA yang baharu walaupun ETA semasa belum tamat tempoh.</p></details><details><summary><span>Adakah saya memerlukan ETA untuk penerbangan transit melalui UK?</span><span class="xplus" aria-hidden="true">+</span></summary><p>Jika anda melepasi kawalan sempadan semasa transit (contohnya untuk bertukar terminal atau mengambil bagasi), anda memerlukan UK ETA. Bagi transit tanpa melepasi sempadan (airside), biasanya ETA tidak diperlukan. Walau bagaimanapun, anda dinasihatkan untuk mengesahkan peraturan dengan syarikat penerbangan dan pihak lapangan terbang.</p></details></div><a class="textlink xmore" href="/ms/soalan-lazim/">Lihat semua soalan lazim <span class="arrow" aria-hidden="true">→</span></a></div></section><section id="nyheter" class="band xsec"><div class="container"><span class="eyebrow">Berita</span><h2>Berita terkini</h2><p class="xlead">Berita penting tentang UK ETA, bayaran dan peraturan kemasukan ke UK.</p><div class="xcards x3"><a class="xcard xlink" href="/ms/bayaran/"><div class="xmeta"><span class="xtag" style="background-color:#8d1812;color:#ffffff">Kemasukan &amp; perjalanan</span><time>2026-04-08</time></div><h3>Bayaran imigresen UK lebih tinggi mulai April 2026</h3><p>Selain ETA, bayaran Home Office yang lain turut meningkat mulai 8 April 2026, termasuk bagi visa kemasukan, permastautinan dan kewarganegaraan.</p></a><a class="xcard xlink" href="/ms/bayaran/"><div class="xmeta"><span class="xtag" style="background-color:#C5A24A;color:#1c1505">Bayaran</span><time>2026-04-08</time></div><h3>Bayaran UK ETA naik kepada £20 (mulai 8 April 2026)</h3><p>Mulai 8 April 2026, bayaran UK ETA ialah £20, berbanding £16 sebelum ini (kenaikan 25%). Tarikh permohonan anda yang menjadi penentu.</p></a><a class="xcard xlink" href="/ms/tempoh-sah/"><div class="xmeta"><span class="xtag" style="background-color:#44403c;color:#ffffff">Keselamatan</span><time>2026-03-01</time></div><h3>Kekal selamat semasa ke UK: perkara yang perlu diberi perhatian</h3><p>Sebelum berlepas, sebaiknya semak nasihat keselamatan terkini dan pastikan pasport serta ETA anda masih sah.</p></a></div><a class="textlink xmore" href="/ms/berita-eta/">Lihat semua berita <span class="arrow" aria-hidden="true">→</span></a></div></section><section class="section xsec"><div class="container"><span class="eyebrow">Panduan</span><h2>Halaman berguna</h2><div class="xcards x3"><a class="xcard xlink xrow" href="/ms/apakah-eta/"><span><h3>Apakah UK ETA?</h3><p>Asas skim ETA</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/cara-memohon/"><span><h3>Cara memohon</h3><p>Borang permohonan, langkah demi langkah</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/bayaran/"><span><h3>Bayaran UK ETA</h3><p>Butiran kos</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/tempoh-sah/"><span><h3>Tempoh sah</h3><p>Bila anda perlu memperbaharui ETA</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/dokumen-diperlukan/"><span><h3>Dokumen yang diperlukan</h3><p>Perkara yang perlu disediakan sebelum memohon</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/cara-memohon/"><span><h3>Halaman rasmi GOV.UK</h3><p>Cara memohon di laman kerajaan</p></span><span class="xgo" aria-hidden="true">→</span></a></div></div></section><section id="more-topics" class="band xsec"><div class="container"><span class="eyebrow">Topik lain</span><h2>Maklumat lanjut tentang ETA dan perjalanan ke UK</h2><h3 style="margin:28px 0 4px">ETA, visa dan permohonan</h3><div class="xcards x3"><a class="xcard xlink xrow" href="/ms/siapa-perlu-eta/"><span><h3>Siapa yang perlu UK ETA?</h3><p>Siapa perlu ETA, siapa dikecualikan, dan mengapa kanak-kanak perlu ETA sendiri</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/eta-atau-visa/"><span><h3>UK ETA atau visa: perbezaannya</h3><p>Perkara yang dibenarkan dengan ETA (sehingga 6 bulan) dan bila anda memerlukan visa</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/visa-standard-visitor-uk/"><span><h3>Visa Standard Visitor UK: apabila ETA tidak mencukupi</h3><p>Bayaran, tempoh dan cara memohon apabila ETA ditolak atau tidak tersedia</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/apabila-eta-tamat-tempoh/"><span><h3>Bilakah UK ETA tamat tempoh, dan bilakah anda perlukan yang baharu?</h3><p>Bila ETA tamat tempoh, bila perlu mohon semula dan perjalanan menjelang tarikh tamat</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/kanak-kanak-dan-keluarga/"><span><h3>UK ETA untuk kanak-kanak dan keluarga</h3><p>Setiap kanak-kanak perlu ETA sendiri — cara memohon untuk seisi keluarga</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/eta-ditolak/"><span><h3>UK ETA ditolak: apa seterusnya?</h3><p>Tiada rayuan terhadap penolakan — visa ialah jalan seterusnya</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/kesilapan-biasa/"><span><h3>Kesilapan biasa dan aplikasi UK ETA</h3><p>Butiran pasport tidak sepadan, gambar, bayaran dan laman palsu — perkara yang perlu dielakkan</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/laman-rasmi-gov-uk/"><span><h3>Laman rasmi GOV.UK untuk memohon UK ETA</h3><p>Cara mengenali GOV.UK, tanda amaran laman palsu, dan bayaran £20</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/syarat-gambar-uk-eta/"><span><h3>Syarat gambar UK ETA</h3><p>Saiz, format fail, latar belakang, cermin mata dan kanak-kanak: peraturan gambar rasmi</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/ireland-utara-dan-ireland-eta/"><span><h3>Ireland Utara, Ireland dan UK ETA</h3><p>Memandu dari Dublin ke Belfast, tinggal di Ireland, dan Common Travel Area</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/transit-melalui-uk/"><span><h3>Transit melalui UK — adakah saya memerlukan UK ETA?</h3><p>Transit airside berbanding landside — bila ETA diperlukan dan pengecualiannya</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/berita-eta/"><span><h3>Berita UK ETA: perubahan terkini</h3><p>Kenaikan bayaran, penguatkuasaan penuh, warganegara EU dan perubahan terkini lain</p></span><span class="xgo" aria-hidden="true">→</span></a></div><h3 style="margin:28px 0 4px">Ketibaan dan tinggal di UK</h3><div class="xcards x3"><a class="xcard xlink xrow" href="/ms/syarat-masuk-uk-dan-visa/"><span><h3>Masuk ke UK: syarat masuk dan visa</h3><p>Bila ETA sudah memadai, bila visa diperlukan, dan perkara yang perlu disediakan di sempadan.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/syarat-pasport-ke-uk/"><span><h3>Syarat pasport ke UK: tempoh sah dan ETA anda</h3><p>Berapa lama pasport anda perlu sah, dan mengapa ETA anda terikat kepadanya.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/kawalan-sempadan-uk-egates/"><span><h3>Kawalan pasport UK dan eGates</h3><p>Siapa yang boleh menggunakan eGates, cara ia berfungsi, dan peraturan baharu untuk kanak-kanak mulai 8 Julai 2026.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/barang-yang-boleh-dibawa-ke-uk/"><span><h3>Apa yang boleh dibawa ke UK? Peraturan kastam UK</h3><p>Tiada daging atau tenusu dari EU, elaun bebas cukai, dan peraturan tunai £10,000.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/membawa-ubat-ke-uk/"><span><h3>Membawa ubat ke UK</h3><p>Bekalan sehingga tiga bulan, butiran preskripsi yang perlu dibawa, dan dadah terkawal.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/cecair-bagasi-tangan-lapangan-terbang-uk/"><span><h3>Cecair dalam bagasi tangan dan pemeriksaan keselamatan di lapangan terbang UK</h3><p>Peraturan 100 ml, pengimbas CT baharu, dan pengecualian untuk makanan bayi dan ubat.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/had-umur-minum-arak-dan-merokok/"><span><h3>Had umur minum arak di England – peraturan merokok dan lain-lain</h3><p>Umur 18 untuk alkohol dan tembakau, larangan merokok di dalam bangunan, vape dan memandu di bawah pengaruh alkohol.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/melancong-ke-uk-bersama-kanak-kanak/"><span><h3>Melancong ke UK bersama kanak-kanak</h3><p>Satu ETA dan pasport bagi setiap kanak-kanak, dan dokumen yang mungkin diminta oleh Border Force.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/lapangan-terbang-london/"><span><h3>5 lapangan terbang utama London</h3><p>Heathrow, Gatwick, Stansted, Luton dan London City, serta cara ke pusat bandar.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/lapangan-terbang-heathrow/"><span><h3>Lapangan Terbang Heathrow (LHR)</h3><p>Terminal 2–5, eGates semasa ketibaan, dan cara terpantas ke pusat London.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/pengangkutan-london-oyster-tanpa-sentuh/"><span><h3>Membayar perjalanan di London: Oyster dan tanpa sentuh</h3><p>Tanpa sentuh, telefon atau Oyster: tambang sama, had harian dan tiada tunai di dalam bas.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/memandu-di-uk/"><span><h3>Bolehkah anda memandu di UK dengan lesen memandu asing?</h3><p>Pandu dengan lesen negara sendiri sehingga 12 bulan; ikut sebelah kiri dan dapatkan insurans.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/mata-wang-tunai-dan-tip-uk/"><span><h3>Mata wang di England dan Scotland: paun, tunai dan tip</h3><p>Paun sterling (GBP), kad diterima hampir di mana-mana, isytihar tunai mulai £10,000.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/bayaran-balik-vat-uk/"><span><h3>Bayaran balik VAT semasa membeli-belah di UK</h3><p>Tiada bayaran balik VAT bagi barang yang dibawa pulang sejak 2021 — dengan satu pengecualian.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/sim-esim-dan-data-mudah-alih-uk/"><span><h3>Kad SIM, eSIM dan internet mudah alih di UK</h3><p>EE, O2, Vodafone, Three: SIM prabayar atau eSIM, telefon tidak berkunci, perayauan.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/palam-soket-dan-voltan-uk/"><span><h3>Soket palam di UK dan London</h3><p>Jenis G, 230 V, 50 Hz: semak INPUT 100–240 V dan bawa penyesuai Jenis G.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/penjagaan-kesihatan-nhs-ghic/"><span><h3>Penjagaan kesihatan, NHS dan GHIC untuk pelawat ke UK</h3><p>A&amp;E dan lawatan GP percuma; EHIC/GHIC untuk pelawat EU; dapatkan insurans perjalanan.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/nombor-kecemasan-dan-keselamatan-uk/"><span><h3>Nombor kecemasan dan keselamatan di UK</h3><p>999 atau 112 dalam kecemasan, 101 untuk hal polis tidak segera, NHS 111 untuk nasihat.</p></span><span class="xgo" aria-hidden="true">→</span></a><a class="xcard xlink xrow" href="/ms/cuti-umum-uk-2026/"><span><h3>Cuti umum UK 2026</h3><p>Tarikh 2026 bagi England dan Wales, dan perkara yang ditutup pada setiap hari.</p></span><span class="xgo" aria-hidden="true">→</span></a></div></div></section><div><section class="finalcta">
+  <div class="bg"><img src="/home/cta-bg.jpg" alt="" width="1600" height="500" loading="lazy" aria-hidden="true"></div>
+  <div class="container">
+    <span class="eyebrow">Sedia untuk perjalanan anda?</span>
+    <h2>Sedia untuk ke UK?</h2>
+    <p>Mohon UK ETA anda dan terima keputusan dengan cepat.</p>
+    <div class="row"><a class="btn btn--ghost" href="https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta" target="_blank" rel="noopener noreferrer">Mulakan permohonan UK ETA <span class="arrow" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+
+</div></div>
+<!--BLOCK-->
+<div class="etahome"><footer class="footer"><div class="container">
+  <a class="brand" href="/ms/">
+    <img src="/home/crown.png" alt="" width="26" height="26">
+    <span><span class="name">UK ETA</span><span class="sub">Kebenaran Perjalanan Elektronik ke United Kingdom</span></span>
+  </a>
+  <nav aria-label="Kaki halaman">
+    <a href="/ms/tentang-panduan-ini/">Tentang laman ini</a><a href="/ms/privasi/">Privasi</a><a href="/ms/notis-undang-undang/">Notis undang-undang</a><a href="/ms/tentang-panduan-ini/">Hubungi kami</a>
+  </nav>
+  <p class="note">Ini bukan laman web rasmi kerajaan United Kingdom.</p>
+</div></footer>
+
+</div>
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"lang":"ms","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://eta-se.com/ms/#website\",\"url\":\"https://eta-se.com/ms/\",\"name\":\"Panduan UK ETA\",\"description\":\"Panduan mudah UK ETA: bayaran £20, sah 2 tahun, tinggal sehingga 6 bulan setiap perjalanan. Cara memohon di laman rasmi GOV.UK.\",\"inLanguage\":\"ms\",\"publisher\":{\"@id\":\"https://eta-se.com/ms/#organization\"}},{\"@type\":\"Organization\",\"@id\":\"https://eta-se.com/ms/#organization\",\"name\":\"Panduan UK ETA\",\"url\":\"https://eta-se.com/\",\"logo\":\"https://eta-se.com/logo-uk-eta.png\"}]}"}}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Allura&family=Inter:wght@400;500;600;700&display=swap","rel":"stylesheet","precedence":"default"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}],null,"$L4"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"kRzIbFDwfte7zy3TgEHw4"}
+3:["$","$L5",null,{}]
+4:["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]
+8:null

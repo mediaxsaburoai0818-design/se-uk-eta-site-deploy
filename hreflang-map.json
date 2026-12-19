@@ -12,7 +12,8 @@
   "he": "/he/",
   "en": "/en/",
   "zh-tw": "/zh-tw/",
-  "zh-cn": "/zh-cn/"
+  "zh-cn": "/zh-cn/",
+  "ms": "/ms/"
  },
  "_codes": {
   "es": "es",
@@ -27,7 +28,8 @@
   "he": "he",
   "en": "en",
   "zh-tw": "zh-Hant",
-  "zh-cn": "zh-Hans"
+  "zh-cn": "zh-Hans",
+  "ms": "ms"
  },
  "what-is-eta": {
   "es": "/es/que-es-la-eta/",
@@ -42,7 +44,8 @@
   "he": "/he/ma-ze-eta/",
   "en": "/en/what-is-the-eta/",
   "zh-tw": "/zh-tw/what-is-eta/",
-  "zh-cn": "/zh-cn/what-is-eta/"
+  "zh-cn": "/zh-cn/what-is-eta/",
+  "ms": "/ms/apakah-eta/"
  },
  "application": {
   "es": "/es/como-solicitarla/",
@@ -57,7 +60,8 @@
   "he": "/he/eich-magishim/",
   "en": "/en/how-to-apply/",
   "zh-tw": "/zh-tw/how-to-apply/",
-  "zh-cn": "/zh-cn/how-to-apply/"
+  "zh-cn": "/zh-cn/how-to-apply/",
+  "ms": "/ms/cara-memohon/"
  },
  "fee": {
   "es": "/es/precio/",
@@ -72,7 +76,8 @@
   "he": "/he/alut/",
   "en": "/en/cost/",
   "zh-tw": "/zh-tw/fee/",
-  "zh-cn": "/zh-cn/fee/"
+  "zh-cn": "/zh-cn/fee/",
+  "ms": "/ms/bayaran/"
  },
  "status-check": {
   "es": "/es/consultar-estado/",
@@ -87,7 +92,8 @@
   "he": "/he/bdikat-status/",
   "en": "/en/check-status/",
   "zh-tw": "/zh-tw/status-check/",
-  "zh-cn": "/zh-cn/status-check/"
+  "zh-cn": "/zh-cn/status-check/",
+  "ms": "/ms/semak-status/"
  },
  "validity": {
   "es": "/es/validez/",
@@ -102,7 +108,8 @@
   "he": "/he/tokef/",
   "en": "/en/validity/",
   "zh-tw": "/zh-tw/validity/",
-  "zh-cn": "/zh-cn/validity/"
+  "zh-cn": "/zh-cn/validity/",
+  "ms": "/ms/tempoh-sah/"
  },
  "processing-time": {
   "es": "/es/tiempo-de-tramitacion/",
@@ -117,7 +124,8 @@
   "he": "/he/zman-tipul/",
   "en": "/en/processing-time/",
   "zh-tw": "/zh-tw/processing-time/",
-  "zh-cn": "/zh-cn/processing-time/"
+  "zh-cn": "/zh-cn/processing-time/",
+  "ms": "/ms/tempoh-pemprosesan/"
  },
  "required-documents": {
   "es": "/es/documentos-necesarios/",
@@ -132,7 +140,8 @@
   "he": "/he/mismachim/",
   "en": "/en/what-you-need/",
   "zh-tw": "/zh-tw/required-documents/",
-  "zh-cn": "/zh-cn/required-documents/"
+  "zh-cn": "/zh-cn/required-documents/",
+  "ms": "/ms/dokumen-diperlukan/"
  },
  "stay-duration": {
   "es": "/es/duracion-de-la-estancia/",
@@ -147,7 +156,8 @@
   "he": "/he/meshech-shehiya/",
   "en": "/en/how-long-you-can-stay/",
   "zh-tw": "/zh-tw/stay-duration/",
-  "zh-cn": "/zh-cn/stay-duration/"
+  "zh-cn": "/zh-cn/stay-duration/",
+  "ms": "/ms/tempoh-tinggal/"
  },
  "faq": {
   "es": "/es/preguntas-frecuentes/",
@@ -162,7 +172,8 @@
   "he": "/he/shealot-nefotzot/",
   "en": "/en/faq/",
   "zh-tw": "/zh-tw/faq/",
-  "zh-cn": "/zh-cn/faq/"
+  "zh-cn": "/zh-cn/faq/",
+  "ms": "/ms/soalan-lazim/"
  },
  "about": {
   "es": "/es/sobre-esta-guia/",
@@ -177,7 +188,8 @@
   "he": "/he/aodot/",
   "en": "/en/about-this-guide/",
   "zh-tw": "/zh-tw/about/",
-  "zh-cn": "/zh-cn/about/"
+  "zh-cn": "/zh-cn/about/",
+  "ms": "/ms/tentang-panduan-ini/"
  },
  "privacy": {
   "es": "/es/privacidad/",
@@ -192,7 +204,8 @@
   "he": "/he/pratiyut/",
   "en": "/en/privacy/",
   "zh-tw": "/zh-tw/privacy/",
-  "zh-cn": "/zh-cn/privacy/"
+  "zh-cn": "/zh-cn/privacy/",
+  "ms": "/ms/privasi/"
  },
  "terms": {
   "es": "/es/aviso-legal/",
@@ -207,7 +220,8 @@
   "he": "/he/meida-mishpati/",
   "en": "/en/legal/",
   "zh-tw": "/zh-tw/terms/",
-  "zh-cn": "/zh-cn/terms/"
+  "zh-cn": "/zh-cn/terms/",
+  "ms": "/ms/notis-undang-undang/"
  },
  "who-needs-eta": {
   "es": "/es/quien-necesita-la-eta/",
@@ -222,7 +236,8 @@
   "he": "/he/mi-tzarich-eta/",
   "en": "/en/who-needs-an-eta/",
   "zh-tw": "/zh-tw/who-needs-an-eta/",
-  "zh-cn": "/zh-cn/who-needs-an-eta/"
+  "zh-cn": "/zh-cn/who-needs-an-eta/",
+  "ms": "/ms/siapa-perlu-eta/"
  },
  "eta-vs-visa": {
   "es": "/es/eta-o-visado/",
@@ -237,7 +252,8 @@
   "he": "/he/eta-o-viza/",
   "en": "/en/eta-or-visa/",
   "zh-tw": "/zh-tw/eta-or-visa/",
-  "zh-cn": "/zh-cn/eta-or-visa/"
+  "zh-cn": "/zh-cn/eta-or-visa/",
+  "ms": "/ms/eta-atau-visa/"
  },
  "standard-visitor-visa": {
   "es": "/es/visado-de-visitante-estandar/",
@@ -252,7 +268,8 @@
   "he": "/he/vizat-mevaker-standard-visitor/",
   "en": "/en/uk-standard-visitor-visa/",
   "zh-tw": "/zh-tw/uk-standard-visitor-visa/",
-  "zh-cn": "/zh-cn/uk-standard-visitor-visa/"
+  "zh-cn": "/zh-cn/uk-standard-visitor-visa/",
+  "ms": "/ms/visa-standard-visitor-uk/"
  },
  "expiration": {
   "es": "/es/caducidad-y-renovacion/",
@@ -267,7 +284,8 @@
   "he": "/he/tokef-eta-pag/",
   "en": "/en/when-eta-expires/",
   "zh-tw": "/zh-tw/when-eta-expires/",
-  "zh-cn": "/zh-cn/when-eta-expires/"
+  "zh-cn": "/zh-cn/when-eta-expires/",
+  "ms": "/ms/apabila-eta-tamat-tempoh/"
  },
  "children-family": {
   "es": "/es/eta-para-ninos-y-familias/",
@@ -282,7 +300,8 @@
   "he": "/he/yeladim-umishpacha/",
   "en": "/en/children-and-families/",
   "zh-tw": "/zh-tw/children-and-families/",
-  "zh-cn": "/zh-cn/children-and-families/"
+  "zh-cn": "/zh-cn/children-and-families/",
+  "ms": "/ms/kanak-kanak-dan-keluarga/"
  },
  "eta-refused": {
   "es": "/es/eta-denegada/",
@@ -297,7 +316,8 @@
   "he": "/he/sirov-eta/",
   "en": "/en/eta-refused/",
   "zh-tw": "/zh-tw/eta-refused/",
-  "zh-cn": "/zh-cn/eta-refused/"
+  "zh-cn": "/zh-cn/eta-refused/",
+  "ms": "/ms/eta-ditolak/"
  },
  "common-mistakes": {
   "es": "/es/errores-frecuentes/",
@@ -312,7 +332,8 @@
   "he": "/he/taoyot-nefotzot/",
   "en": "/en/common-mistakes/",
   "zh-tw": "/zh-tw/common-mistakes/",
-  "zh-cn": "/zh-cn/common-mistakes/"
+  "zh-cn": "/zh-cn/common-mistakes/",
+  "ms": "/ms/kesilapan-biasa/"
  },
  "official-gov-uk": {
   "es": "/es/web-oficial-gov-uk/",
@@ -327,7 +348,8 @@
   "he": "/he/haatar-harishmi-gov-uk/",
   "en": "/en/official-gov-uk-site/",
   "zh-tw": "/zh-tw/official-gov-uk-site/",
-  "zh-cn": "/zh-cn/official-gov-uk-site/"
+  "zh-cn": "/zh-cn/official-gov-uk-site/",
+  "ms": "/ms/laman-rasmi-gov-uk/"
  },
  "photo-requirements": {
   "es": "/es/requisitos-foto-eta/",
@@ -341,7 +363,8 @@
   "ko": "/ko/eta-sajin-gyujeong/",
   "he": "/he/drishot-tmuna-eta/",
   "en": "/en/uk-eta-photo-requirements/",
-  "zh-tw": "/zh-tw/uk-eta-photo-requirements/"
+  "zh-tw": "/zh-tw/uk-eta-photo-requirements/",
+  "ms": "/ms/syarat-gambar-uk-eta/"
  },
  "northern-ireland-ireland": {
   "es": "/es/irlanda-del-norte-eta/",
@@ -356,7 +379,8 @@
   "he": "/he/tzfon-irland-veirland/",
   "en": "/en/northern-ireland-ireland-eta/",
   "zh-tw": "/zh-tw/northern-ireland-ireland-eta/",
-  "zh-cn": "/zh-cn/northern-ireland-and-ireland/"
+  "zh-cn": "/zh-cn/northern-ireland-and-ireland/",
+  "ms": "/ms/ireland-utara-dan-ireland-eta/"
  },
  "mobile-app": {
   "es": "/es/app-oficial-uk-eta/",
@@ -371,7 +395,8 @@
   "he": "/he/aplikatziyat-eta/",
   "en": "/en/uk-eta-app/",
   "zh-tw": "/zh-tw/uk-eta-app/",
-  "zh-cn": "/zh-cn/uk-eta-app/"
+  "zh-cn": "/zh-cn/uk-eta-app/",
+  "ms": "/ms/aplikasi-uk-eta/"
  },
  "transit": {
   "es": "/es/transito-por-el-reino-unido/",
@@ -386,7 +411,8 @@
   "he": "/he/maavar-transit/",
   "en": "/en/transit-through-the-uk/",
   "zh-tw": "/zh-tw/transit-through-the-uk/",
-  "zh-cn": "/zh-cn/transit-through-the-uk/"
+  "zh-cn": "/zh-cn/transit-through-the-uk/",
+  "ms": "/ms/transit-melalui-uk/"
  },
  "eta-news": {
   "es": "/es/noticias-uk-eta/",
@@ -401,7 +427,8 @@
   "he": "/he/chadashot-eta/",
   "en": "/en/eta-news/",
   "zh-tw": "/zh-tw/eta-news/",
-  "zh-cn": "/zh-cn/eta-news/"
+  "zh-cn": "/zh-cn/eta-news/",
+  "ms": "/ms/berita-eta/"
  },
  "entry-and-visa": {
   "es": "/es/entrada-y-visado/",
@@ -416,7 +443,8 @@
   "he": "/he/knisa-levritania-viza/",
   "en": "/en/uk-entry-requirements-and-visas/",
   "zh-tw": "/zh-tw/uk-entry-requirements-and-visas/",
-  "zh-cn": "/zh-cn/uk-entry-requirements-and-visas/"
+  "zh-cn": "/zh-cn/uk-entry-requirements-and-visas/",
+  "ms": "/ms/syarat-masuk-uk-dan-visa/"
  },
  "passport-requirements": {
   "es": "/es/requisitos-del-pasaporte/",
@@ -431,7 +459,8 @@
   "he": "/he/drishot-darkon/",
   "en": "/en/passport-rules-for-the-uk/",
   "zh-tw": "/zh-tw/passport-rules-for-the-uk/",
-  "zh-cn": "/zh-cn/passport-rules-for-the-uk/"
+  "zh-cn": "/zh-cn/passport-rules-for-the-uk/",
+  "ms": "/ms/syarat-pasport-ke-uk/"
  },
  "uk-border-egates": {
   "es": "/es/control-de-pasaportes-egates/",
@@ -446,7 +475,8 @@
   "he": "/he/bikoret-gvulot-egates/",
   "en": "/en/uk-border-control-egates/",
   "zh-tw": "/zh-tw/uk-border-control-egates/",
-  "zh-cn": "/zh-cn/uk-border-control-egates/"
+  "zh-cn": "/zh-cn/uk-border-control-egates/",
+  "ms": "/ms/kawalan-sempadan-uk-egates/"
  },
  "uk-customs-rules": {
   "es": "/es/aduana-reino-unido/",
@@ -461,7 +491,8 @@
   "he": "/he/mechess-levritania/",
   "en": "/en/what-you-can-bring-into-the-uk/",
   "zh-tw": "/zh-tw/what-you-can-bring-into-the-uk/",
-  "zh-cn": "/zh-cn/what-you-can-bring-into-the-uk/"
+  "zh-cn": "/zh-cn/what-you-can-bring-into-the-uk/",
+  "ms": "/ms/barang-yang-boleh-dibawa-ke-uk/"
  },
  "bringing-medicines": {
   "es": "/es/llevar-medicamentos/",
@@ -476,7 +507,8 @@
   "he": "/he/trufot-levritania/",
   "en": "/en/taking-medicine-to-the-uk/",
   "zh-tw": "/zh-tw/taking-medicine-to-the-uk/",
-  "zh-cn": "/zh-cn/taking-medicine-to-the-uk/"
+  "zh-cn": "/zh-cn/taking-medicine-to-the-uk/",
+  "ms": "/ms/membawa-ubat-ke-uk/"
  },
  "airport-security-liquids": {
   "es": "/es/liquidos-equipaje-de-mano/",
@@ -491,7 +523,8 @@
   "he": "/he/nozlim-bemizvada/",
   "en": "/en/hand-luggage-liquids-uk-airports/",
   "zh-tw": "/zh-tw/hand-luggage-liquids-uk-airports/",
-  "zh-cn": "/zh-cn/hand-luggage-liquids-uk-airports/"
+  "zh-cn": "/zh-cn/hand-luggage-liquids-uk-airports/",
+  "ms": "/ms/cecair-bagasi-tangan-lapangan-terbang-uk/"
  },
  "smoking-alcohol-rules": {
   "es": "/es/alcohol-y-tabaco/",
@@ -506,7 +539,8 @@
   "he": "/he/alkohol-veishun/",
   "en": "/en/drinking-age-and-smoking-rules/",
   "zh-tw": "/zh-tw/drinking-age-and-smoking-rules/",
-  "zh-cn": "/zh-cn/drinking-age-and-smoking-rules/"
+  "zh-cn": "/zh-cn/drinking-age-and-smoking-rules/",
+  "ms": "/ms/had-umur-minum-arak-dan-merokok/"
  },
  "travelling-with-children": {
   "es": "/es/viajar-con-ninos/",
@@ -521,7 +555,8 @@
   "he": "/he/nesia-im-yeladim/",
   "en": "/en/travelling-to-the-uk-with-children/",
   "zh-tw": "/zh-tw/travelling-to-the-uk-with-children/",
-  "zh-cn": "/zh-cn/travelling-to-the-uk-with-children/"
+  "zh-cn": "/zh-cn/travelling-to-the-uk-with-children/",
+  "ms": "/ms/melancong-ke-uk-bersama-kanak-kanak/"
  },
  "london-airports": {
   "es": "/es/aeropuertos-de-londres/",
@@ -536,7 +571,8 @@
   "he": "/he/sdot-teufa-london/",
   "en": "/en/london-airports/",
   "zh-tw": "/zh-tw/london-airports/",
-  "zh-cn": "/zh-cn/london-airports/"
+  "zh-cn": "/zh-cn/london-airports/",
+  "ms": "/ms/lapangan-terbang-london/"
  },
  "heathrow": {
   "es": "/es/aeropuerto-heathrow/",
@@ -551,7 +587,8 @@
   "he": "/he/sde-teufa-heathrow/",
   "en": "/en/heathrow-airport/",
   "zh-tw": "/zh-tw/heathrow-airport/",
-  "zh-cn": "/zh-cn/heathrow-airport/"
+  "zh-cn": "/zh-cn/heathrow-airport/",
+  "ms": "/ms/lapangan-terbang-heathrow/"
  },
  "transport-oyster": {
   "es": "/es/transporte-londres-oyster/",
@@ -566,7 +603,8 @@
   "he": "/he/tachbura-london-oyster/",
   "en": "/en/london-transport-oyster-contactless/",
   "zh-tw": "/zh-tw/london-transport-oyster-contactless/",
-  "zh-cn": "/zh-cn/london-transport-oyster-contactless/"
+  "zh-cn": "/zh-cn/london-transport-oyster-contactless/",
+  "ms": "/ms/pengangkutan-london-oyster-tanpa-sentuh/"
  },
  "driving-in-uk": {
   "es": "/es/conducir-en-reino-unido/",
@@ -581,7 +619,8 @@
   "he": "/he/nehiga-bevritania/",
   "en": "/en/driving-in-the-uk/",
   "zh-tw": "/zh-tw/driving-in-the-uk/",
-  "zh-cn": "/zh-cn/driving-in-the-uk/"
+  "zh-cn": "/zh-cn/driving-in-the-uk/",
+  "ms": "/ms/memandu-di-uk/"
  },
  "money-currency": {
   "es": "/es/moneda-libra-esterlina/",
@@ -596,7 +635,8 @@
   "he": "/he/matbea-vekesef-bevritania/",
   "en": "/en/uk-currency-cash-tipping/",
   "zh-tw": "/zh-tw/uk-currency-cash-tipping/",
-  "zh-cn": "/zh-cn/uk-currency-cash-tipping/"
+  "zh-cn": "/zh-cn/uk-currency-cash-tipping/",
+  "ms": "/ms/mata-wang-tunai-dan-tip-uk/"
  },
  "vat-refund": {
   "es": "/es/devolucion-iva-compras/",
@@ -611,7 +651,8 @@
   "he": "/he/hechzer-maam-bevritania/",
   "en": "/en/uk-vat-refund-tax-free-shopping/",
   "zh-tw": "/zh-tw/uk-vat-refund-tax-free-shopping/",
-  "zh-cn": "/zh-cn/uk-vat-refund-tax-free-shopping/"
+  "zh-cn": "/zh-cn/uk-vat-refund-tax-free-shopping/",
+  "ms": "/ms/bayaran-balik-vat-uk/"
  },
  "sim-mobile": {
   "es": "/es/tarjeta-sim-internet-movil/",
@@ -626,7 +667,8 @@
   "he": "/he/sim-vegalisha-bevritania/",
   "en": "/en/uk-sim-esim-mobile-data/",
   "zh-tw": "/zh-tw/uk-sim-esim-mobile-data/",
-  "zh-cn": "/zh-cn/uk-sim-esim-mobile-data/"
+  "zh-cn": "/zh-cn/uk-sim-esim-mobile-data/",
+  "ms": "/ms/sim-esim-dan-data-mudah-alih-uk/"
  },
  "power-plug": {
   "es": "/es/enchufes-reino-unido/",
@@ -641,7 +683,8 @@
   "he": "/he/sheka-vemetach-bevritania/",
   "en": "/en/uk-plug-socket-voltage/",
   "zh-tw": "/zh-tw/uk-plug-socket-voltage/",
-  "zh-cn": "/zh-cn/uk-plug-socket-voltage/"
+  "zh-cn": "/zh-cn/uk-plug-socket-voltage/",
+  "ms": "/ms/palam-soket-dan-voltan-uk/"
  },
  "healthcare-nhs": {
   "es": "/es/sanidad-nhs-tarjeta-sanitaria/",
@@ -656,7 +699,8 @@
   "he": "/he/briut-nhs/",
   "en": "/en/uk-healthcare-nhs-ghic/",
   "zh-tw": "/zh-tw/uk-healthcare-nhs-ghic/",
-  "zh-cn": "/zh-cn/uk-healthcare-nhs-ghic/"
+  "zh-cn": "/zh-cn/uk-healthcare-nhs-ghic/",
+  "ms": "/ms/penjagaan-kesihatan-nhs-ghic/"
  },
  "safety-emergency": {
   "es": "/es/emergencias-seguridad-reino-unido/",
@@ -671,7 +715,8 @@
   "he": "/he/chirum-vebitachon/",
   "en": "/en/uk-emergency-numbers-safety/",
   "zh-tw": "/zh-tw/uk-emergency-numbers-safety/",
-  "zh-cn": "/zh-cn/uk-emergency-numbers-safety/"
+  "zh-cn": "/zh-cn/uk-emergency-numbers-safety/",
+  "ms": "/ms/nombor-kecemasan-dan-keselamatan-uk/"
  },
  "bank-holidays": {
   "es": "/es/festivos-bank-holidays/",
@@ -686,6 +731,7 @@
   "he": "/he/chagim-bevritania-2026/",
   "en": "/en/uk-bank-holidays-2026/",
   "zh-tw": "/zh-tw/uk-bank-holidays-2026/",
-  "zh-cn": "/zh-cn/uk-bank-holidays-2026/"
+  "zh-cn": "/zh-cn/uk-bank-holidays-2026/",
+  "ms": "/ms/cuti-umum-uk-2026/"
  }
 }
