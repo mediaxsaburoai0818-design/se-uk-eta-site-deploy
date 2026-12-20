@@ -3,7 +3,7 @@
 6:I[56961,["/de/_next/static/chunks/01-_0x9doudms.js","/de/_next/static/chunks/07l11fopuz_h..js"],"OutletBoundary"]
 7:"$Sreact.suspense"
 :HL["https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Allura&family=Inter:wght@400;500;600;700&display=swap","style"]
-2:T5bb2,<div class="etahome">
+2:T5bf3,<div class="etahome">
 
 
 <div class="trustbar"><div class="container">
